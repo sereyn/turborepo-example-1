@@ -1,0 +1,13 @@
+{
+  "name": "@repo/prettier-config",
+  "version": "1.0.0",
+  "description": "Shared Prettier configuration",
+  "type": "module",
+  "exports": "./index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "devDependencies": {
+    "prettier": ">=3.0.0"
+  }
+}

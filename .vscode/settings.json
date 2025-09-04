@@ -1,0 +1,7 @@
+{
+  "prettier.configPath": "./packages/prettier-config/index.js",
+  "javascript.preferences.quoteStyle": "single",
+  "typescript.preferences.quoteStyle": "single",
+  "javascript.format.semicolons": "remove",
+  "typescript.format.semicolons": "remove"
+}
