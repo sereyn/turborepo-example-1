@@ -7,21 +7,26 @@
     "dev": "tsx watch src/index.ts",
     "test": "echo \"Error: no test specified\" && exit 1",
     "format": "prettier . --write",
-    "build": "node ./scripts/build.js",
+    "build": "rollup -c",
     "preview": "node dist/index.mjs"
   },
-  "bin": "./dist/index.mjs",
   "imports": {
     "#/*": "./src/*"
   },
   "devDependencies": {
     "@repo/prettier-config": "*",
     "@repo/tsconfig": "*",
+    "@rollup/plugin-commonjs": "^28.0.6",
+    "@rollup/plugin-json": "^6.1.0",
+    "@rollup/plugin-node-resolve": "^16.0.1",
+    "@rollup/plugin-replace": "^6.0.2",
+    "@rollup/plugin-typescript": "^12.1.4",
     "@types/cors": "^2.8.19",
     "@types/express": "^5.0.3",
     "@types/node": "^24.3.1",
-    "pkgroll": "^2.15.4",
     "prettier": "^3.6.2",
+    "rollup": "^4.50.0",
+    "tslib": "^2.8.1",
     "tsx": "^4.20.5"
   },
   "dependencies": {
