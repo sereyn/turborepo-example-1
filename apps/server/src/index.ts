@@ -1,13 +1,17 @@
 import express from 'express'
 import { readFileSync } from 'fs'
 import { join } from 'path'
+import cors from 'cors'
+import { appEnv } from './app-env'
+
+const port = appEnv.PORT ?? 3000
 
 const app = express()
-const port = process.env.PORT || 3000
-
-app.get('/', (req, res) => {
-  res.send('Hello World!')
-})
+app.use(
+  cors({
+    origin: appEnv.FRONTEND_DOMAIN,
+  }),
+)
 
 // /version endpoint
 app.get('/version', (req, res) => {
