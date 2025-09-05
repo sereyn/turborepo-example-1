@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react'
-import { appEnv } from '@/app-env'
+import { appEnv } from '#/app-env'
 
 function App() {
   const [version, setVersion] = useState('')

@@ -2,18 +2,25 @@
   "name": "server",
   "version": "1.0.0",
   "description": "",
+  "type": "module",
   "scripts": {
     "dev": "tsx watch src/index.ts",
     "test": "echo \"Error: no test specified\" && exit 1",
-    "format": "prettier . --write"
+    "format": "prettier . --write",
+    "build": "node ./scripts/build.js",
+    "preview": "node dist/index.mjs"
   },
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
+  "bin": "./dist/index.mjs",
+  "imports": {
+    "#/*": "./src/*"
+  },
   "devDependencies": {
     "@repo/prettier-config": "*",
+    "@repo/tsconfig": "*",
     "@types/cors": "^2.8.19",
     "@types/express": "^5.0.3",
+    "@types/node": "^24.3.1",
+    "pkgroll": "^2.15.4",
     "prettier": "^3.6.2",
     "tsx": "^4.20.5"
   },

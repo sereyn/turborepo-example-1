@@ -10,5 +10,8 @@ export default defineConfig(({ mode }) => {
     server: {
       port: process.env.DEV_PORT ? parseInt(process.env.DEV_PORT) : undefined,
     },
+    preview: {
+      port: process.env.DEV_PORT ? parseInt(process.env.DEV_PORT) : undefined,
+    },
   }
 })

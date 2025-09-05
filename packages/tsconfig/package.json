@@ -1,0 +1,12 @@
+{
+  "name": "@repo/tsconfig",
+  "version": "1.0.0",
+  "description": "Shared tsconfig",
+  "type": "module",
+  "exports": {
+    "./lint": "./tsconfig.lint.json"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
