@@ -5,8 +5,15 @@
 This repository is a [Turborepo](https://turbo.build/) monorepo. It contains multiple applications and shared packages, managed via `turbo.json` at the root. The structure is as follows:
 
 - **apps/client**: Frontend app (React, Vite, TypeScript)
+  - Contains the main frontend application with Vite as the build tool.
+  - Entry point: `src/main.tsx`.
 - **apps/server**: Backend app (Node.js, TypeScript)
+  - Contains the backend application with a Rollup configuration for bundling.
+  - Entry point: `src/index.ts`.
 - **packages/prettier-config**: Shared Prettier configuration
+  - Provides a centralized Prettier configuration for consistent formatting.
+- **packages/tsconfig**: Shared TypeScript configurations
+  - Contains reusable TypeScript configurations for linting and project setup.
 
 ## General Guidelines
 
